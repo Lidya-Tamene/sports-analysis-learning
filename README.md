@@ -1,1 +1,13 @@
-# sports-analysis-learning
+# Sports Analysis Learning
+
+My goal is to become a sports analyst.
+
+## Skills I'm Learning
+- Python
+- GitHub
+- Data Analysis
+- Sports Statistics
+
+## Projects
+1. Football statistics analysis
+2. Team performance analysis
